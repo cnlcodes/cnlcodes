@@ -38,7 +38,7 @@ WGU coursework. A relational database for a library system in MySQL: schema desi
 
 ## Background
 
-Website & CMS Coordinator Intern at FTLO Travel (2024): maintained a 36-trip-page website, with QA and updates on 3 trip pages every work day. That work cut JavaScript errors from 15% to 0.8%, raised the site performance score from 68 to 84, improved SEO URL scores by 30% across 100+ optimized pages, and I wrote the SOPs behind the work.
+Website & CMS Coordinator Intern at FTLO Travel (2024): maintained a 36-trip-page website, with QA and updates on 3 trip pages a day, every work day. That work cut JavaScript errors from 15% to 0.8%, raised the site performance score from 68 to 84, improved SEO URL scores by 30% across 100+ optimized pages, and I wrote the SOPs behind the work.
 
 ## What I am after
 
