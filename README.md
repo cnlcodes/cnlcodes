@@ -1,3 +1,5 @@
+![Ciera Locke — Marketing Operations & Analytics](github-readme-banner.png)
+
 # Ciera Locke
 
 Marketing Operations & Martech Analytics | CRM, Marketing Automation & HubSpot | Data Analysis, SQL & CMS
